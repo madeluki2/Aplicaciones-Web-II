@@ -5,11 +5,12 @@ func main() {
 	var b int
 	var operador string
 
+	fmt.Println("======= CALCULADORA CIENTIFICA v1.0 =======")
 	fmt.Println("Ingrese el primer valor:")
 	fmt.Scan(&a)
 	fmt.Println("Ingrese el segundo valor:")
 	fmt.Scan(&b)
-	fmt.Println("Ingrese el operador:")
+	fmt.Println("Ingrese el operador: +, -, *, /, ^, !")
 	fmt.Scan(&operador)
 
 	for {
